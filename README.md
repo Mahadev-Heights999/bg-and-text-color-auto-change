@@ -1,0 +1,1 @@
+# bg-and-text-color-auto-change
