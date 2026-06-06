@@ -1,0 +1,46 @@
+div{
+    width: 1000px;
+    height: 200px;
+	border: black 2px solid;
+	margin: 100px auto;
+	display: flex;
+	justify-content: space-around;
+	border: none;
+
+}
+#j,#s,#r{
+	font-size: 150px;
+	color: white;
+
+	animation: ram .1s infinite;
+}
+@keyframes ram {
+
+ 0%{ color:red; }
+ 10%{ color:black; }
+ 20%{ color:orange; }
+ 30%{ color:pink; }
+ 40%{ color:gray; }
+ 50%{ color:green; }
+ 60%{ color:yellow; }
+ 70%{ color:blue; }
+ 80%{ color:#eee; }
+ 90%{ color:silver; }
+ 100%{color: white;}
+
+
+
+}
+#j{
+
+	animation-delay:1s ;
+}
+#s{
+
+	animation-delay:2s ;
+}
+#r{
+
+	animation-delay:3s ;
+}
+
